@@ -7,7 +7,6 @@ from newspaper import Article
 # Load environment variables
 load_dotenv()
 
-
 app = Flask(__name__)
 
 NEWSAPI_KEY = os.getenv("NEWSAPI_KEY")

@@ -76,4 +76,4 @@ Newspaper3k
  for article extraction.
 
 Bootstrap
- for responsive UI components.
+  for responsive UI components.
